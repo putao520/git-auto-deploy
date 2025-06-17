@@ -1,0 +1,25 @@
+mode: set
+git-auto-deploy/pkg/models/webhook.go:23.47,24.17 1 1
+git-auto-deploy/pkg/models/webhook.go:24.17,26.3 1 1
+git-auto-deploy/pkg/models/webhook.go:29.2,29.45 1 1
+git-auto-deploy/pkg/models/webhook.go:29.45,31.3 1 1
+git-auto-deploy/pkg/models/webhook.go:34.2,34.44 1 1
+git-auto-deploy/pkg/models/webhook.go:34.44,36.3 1 1
+git-auto-deploy/pkg/models/webhook.go:39.2,39.14 1 1
+git-auto-deploy/pkg/models/webhook.go:43.45,45.2 1 1
+git-auto-deploy/pkg/models/webhook.go:48.50,49.25 1 1
+git-auto-deploy/pkg/models/webhook.go:49.25,51.3 1 1
+git-auto-deploy/pkg/models/webhook.go:52.2,52.29 1 1
+git-auto-deploy/pkg/models/webhook.go:64.46,65.18 1 1
+git-auto-deploy/pkg/models/webhook.go:65.18,67.3 1 1
+git-auto-deploy/pkg/models/webhook.go:68.2,68.19 1 1
+git-auto-deploy/pkg/models/webhook.go:79.38,80.19 1 1
+git-auto-deploy/pkg/models/webhook.go:80.19,82.3 1 1
+git-auto-deploy/pkg/models/webhook.go:83.2,83.13 1 1
+git-auto-deploy/pkg/models/webhook.go:93.42,94.35 1 1
+git-auto-deploy/pkg/models/webhook.go:94.35,96.3 1 1
+git-auto-deploy/pkg/models/webhook.go:97.2,97.18 1 1
+git-auto-deploy/pkg/models/webhook.go:97.18,99.3 1 1
+git-auto-deploy/pkg/models/webhook.go:100.2,100.19 1 1
+git-auto-deploy/pkg/models/webhook.go:100.19,102.3 1 1
+git-auto-deploy/pkg/models/webhook.go:103.2,103.23 1 1

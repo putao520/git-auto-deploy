@@ -1,0 +1,55 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 9999,
+    "read_timeout": "10s",
+    "write_timeout": "10s",
+    "shutdown_timeout": "5s",
+    "enable_graceful_stop": true
+  },
+  "repository": {
+    "url": "https://github.com/test/repo.git",
+    "local_path": "./test-repo",
+    "platform": "github",
+    "ssh_key_path": "",
+    "use_ssh": false,
+    "auto_create_path": true
+  },
+  "webhook": {
+    "secret": "test-secret-123",
+    "endpoint": "/webhook",
+    "enable_signature_verify": false
+  },
+  "branch_filter": {
+    "type": "exact",
+    "pattern": "main",
+    "enabled": true
+  },
+  "commands": {
+    "git_pull": false,
+    "docker_build": {
+      "enabled": false,
+      "dockerfile": "Dockerfile",
+      "tag": "test:latest",
+      "build_args": [],
+      "build_context": ".",
+      "no_cache": false
+    },
+    "docker_compose": {
+      "enabled": false,
+      "compose_file": "docker-compose.yml",
+      "service_name": "",
+      "extra_args": [],
+      "force_recreate": false
+    },
+    "custom_commands": [],
+    "working_dir": "./test-repo",
+    "timeout": "60s"
+  },
+  "logging": {
+    "level": "debug",
+    "format": "text",
+    "output": "stdout",
+    "file": ""
+  }
+} 

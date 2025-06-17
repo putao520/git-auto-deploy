@@ -1,0 +1,56 @@
+# 二进制文件
+git-auto-deploy
+git-auto-deploy.exe
+dist/
+
+# 配置文件（保护敏感信息）
+config.json
+*.config.json
+!config.json.example
+
+# 日志文件
+*.log
+logs/
+
+# 测试和覆盖率
+*.test
+*.out
+coverage.html
+coverage.txt
+
+# IDE和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Go特定
+vendor/
+go.sum
+
+# 临时文件
+*.tmp
+*.temp
+.cache/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 环境变量文件
+.env
+.env.local
+
+# 构建产物
+build/
+dist/
+
+# 调试文件
+debug
+__debug_bin
+
+# Air配置（热重载）
+.air.toml
+tmp/ 
