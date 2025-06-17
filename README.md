@@ -1,5 +1,7 @@
 # Git Auto Deploy
 
+🇨🇳 中文 | [🇺🇸 English](README.en.md)
+
 一个轻量级的基于Webhook的自动化部署工具，支持GitHub、GitLab和Bitbucket。当您的Git仓库收到推送时，自动执行git pull、docker build和docker compose部署。
 
 ![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
